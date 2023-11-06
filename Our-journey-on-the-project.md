@@ -1,3 +1,4 @@
+# The birth and conception of Louis
 First, we researched the general principles and mechanics of AI Generative Text Tools and learned as much as we possibly could about them. Unfortunately we had problems finding a free API key but eventually worked around it and overcame the challenge by deciding to use Twitter API.
 
 Once we decided to use Twitter API, we signed up for Twitter and created our account, but had to fill out a lot of forms. Generally, it was extremely complex to set up and took a lot of effort. Just to be able to sign up for the Twitter Developer Program, we had to create an HTML website, on which we created 2 pages: our terms of service and conditions, and our privacy policy. These can be found here: https://bottlesincorporated.github.io/louisai.github.io/index.html. In addition, the API was also very limited. But we overcome this obstacle later in our process.
